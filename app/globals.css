@@ -12,24 +12,24 @@
   --color-accent: var(--accent);
   --color-primary-foreground: var(--primary-foreground);
   --font-sans: var(--font-kanit), sans-serif;
-  --font-mono: var(--font-geist-mono), monospace;
+  --font-mono: var(--font-kanit), sans-serif;
   --radius: 0.75rem;
 }
 
 :root {
   --background: #0c0c0c;
   --foreground: #d7e2ea;
-  --surface: #d7e2ea;
+  --surface: #ffffff;
   --surface-foreground: #0c0c0c;
-  --accent: #8fb8ca;
-  --primary-foreground: #0c0c0c;
+  --accent: #d7e2ea;
+  --primary-foreground: #ffffff;
   color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
 html, body { min-height: 100%; margin: 0; padding: 0; background: var(--background); }
 body { color: var(--foreground); font-weight: 300; }
-::selection { color: var(--background); background: var(--accent); }
+::selection { color: var(--background); background: var(--foreground); }
 
 .hero-heading {
   background: linear-gradient(180deg, #646973 0%, #bbccd7 100%);
@@ -38,22 +38,16 @@ body { color: var(--foreground); font-weight: 300; }
   -webkit-text-fill-color: transparent;
 }
 
-.hero { min-height: 720px; }
+.hero { min-height: 100svh; }
 .contact-button {
-  background: linear-gradient(123deg, #18011f 7%, #7621b0 42%, #b600a8 73%, #be4c00 100%);
-  box-shadow: 0 4px 16px rgb(118 33 176 / 24%), inset 3px 3px 14px rgb(255 255 255 / 18%);
-  outline: 1px solid rgb(215 226 234 / 85%);
-  outline-offset: 3px;
+  background: linear-gradient(123deg, #18011f 7%, #b600a8 37%, #7621b0 72%, #be4c00 100%);
+  box-shadow: 0 4px 4px rgb(181 1 167 / 25%), inset 4px 4px 12px #7721b1;
+  outline: 2px solid #fff;
+  outline-offset: -3px;
 }
-.hero-orbit { animation: orbit-pulse 8s ease-in-out infinite alternate; }
-.hero-orbit-inner { animation: orbit-pulse 8s ease-in-out -3s infinite alternate-reverse; }
-.chapter-wrap { position: sticky; }
-.chapter-mark { color: rgb(215 226 234 / 3.5%); font-size: clamp(12rem, 30vw, 30rem); }
-.marquee-track { animation: marquee 38s linear infinite; }
-.marquee-track:hover { animation-play-state: paused; }
-
-@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@keyframes orbit-pulse { from { transform: scale(0.96) rotate(-12deg); opacity: 0.45; } to { transform: scale(1.04) rotate(12deg); opacity: 0.9; } }
+.portrait { transition-property: transform; }
+.project-card-wrap { position: sticky; }
+.marquee-track { will-change: transform; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
