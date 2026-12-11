@@ -4,7 +4,7 @@ import { FadeIn } from './fade-in'
 const ventures = [
   {
     number: '01', name: 'XRGO Securities', type: 'Current role · CMO — Marketing Specialist',
-    description: 'XRGO focuses on pragmatic enterprise cybersecurity, including threat detection, AI-powered threat hunting, vulnerability scanning, network and endpoint security, and security operations. My role-relevant focus includes brand positioning, marketing strategy, growth communications, go-to-market execution, and translating complex capabilities into clear business value.'
+    description: 'XRGO focuses on pragmatic enterprise cybersecurity, including threat detection, AI-powered threat hunting, vulnerability scanning, network and endpoint security, and security operations. My role-relevant focus includes brand positioning, marketing strategy, growth communications, go-to-market execution, and translating complex capabilities into clear business value.',
     href: 'https://xrgosecurities.com', label: 'Company story',
   },
   {
